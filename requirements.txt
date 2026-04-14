@@ -1,0 +1,12 @@
+langgraph
+opencv-python
+pytesseract
+easyocr
+Pillow
+scikit-image
+ultralytics
+mrz
+pycountry
+python-dateutil
+pydantic
+structlog

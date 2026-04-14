@@ -1,0 +1,9 @@
+class OCRState:
+    image_raw: bytes
+    image_processed: bytes
+    diag_flag: dict
+    ocr_raw: str
+    confidence: float
+    mrz_fields: dict
+    validation_ok: bool
+    retry_count: int
