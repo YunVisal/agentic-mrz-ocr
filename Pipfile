@@ -1,0 +1,24 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+langgraph = "*"
+opencv-python = "*"
+pytesseract = "*"
+easyocr = "*"
+pillow = "*"
+scikit-image = "*"
+ultralytics = "*"
+mrz = "*"
+pycountry = "*"
+python-dateutil = "*"
+pydantic = "*"
+structlog = "*"
+pytest = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
